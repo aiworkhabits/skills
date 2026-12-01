@@ -7,6 +7,7 @@ They're free. No email, no sign-up. The same list with copy buttons is at https:
 | Skill | What it does | Read it |
 |---|---|---|
 | done | I run it when a task is finished. It checks the work against what I asked for before it tidies anything up. | [SKILL.md](skills/done/SKILL.md) |
+| skill-check | I use it before I install a skill someone else made. My AI reads every file and tells me what it does, whether it's safe, and whether it fits me. It never installs anything. | [SKILL.md](skills/skill-check/SKILL.md) |
 
 ## Read it before you install it
 
@@ -14,7 +15,7 @@ A skill is a page of instructions your AI will follow. Don't install one you hav
 
 ## Install
 
-You need a computer with Claude Code or Codex. Copy this and send it to your AI:
+You need a computer with Claude Code or Codex. Copy this and send it to your AI. It installs done. For another skill, change the name in both places:
 
 ```
 Install the skill at https://github.com/aiworkhabits/skills/tree/main/skills/done into my personal skills folder so I can use it in every project. Read the whole file first and tell me in plain words what it does. If I already have a skill called done, stop and ask me before you replace anything. When it's in, tell me how to run it.
