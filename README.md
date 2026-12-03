@@ -8,6 +8,7 @@ They're free. No email, no sign-up. The same list with copy buttons is at https:
 |---|---|---|
 | done | I run it when a task is finished. It checks the work against what I asked for before it tidies anything up. | [SKILL.md](skills/done/SKILL.md) |
 | skill-check | I use it before I install a skill someone else made. My AI reads every file and tells me what it does, whether it's safe, and whether it fits me. It never installs anything. | [SKILL.md](skills/skill-check/SKILL.md) |
+| grill-me | I use it when an idea is still fuzzy. My AI interviews me a few questions at a time, lists what I decided, and starts only after I say the list is right. | [SKILL.md](skills/grill-me/SKILL.md) |
 
 ## Read it before you install it
 
